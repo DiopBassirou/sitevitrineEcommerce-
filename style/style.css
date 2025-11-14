@@ -1,0 +1,83 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.sidebar {
+    background-color: #0d6efd;
+    color: white;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    padding-top: 20px;
+}
+.main-content {
+    margin-left: 250px;
+    padding: 20px;
+}
+.header {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+.table-container {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 20px;
+    overflow-x: auto;
+}
+.table thead th {
+    background-color: #e9ecef;
+    border-top: none;
+}
+.table tbody tr:hover { 
+    background-color: #f1f8ff; 
+}
+.ref-compteur { 
+    background-color: #dfffd6; 
+    font-weight: bold; 
+}
+.device { 
+    background-color: #d0e2ff; 
+}
+.solde { 
+    font-weight: bold; 
+}
+.btn-rounded { 
+    border-radius: 50px; 
+}
+.pagination-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+.checkbox-item {
+    margin-bottom: 8px;
+}
+.checkbox-item input {
+    margin-right: 10px;
+}
+.logo {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+.nav-item {
+    padding: 10px 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.nav-item:hover {
+    background-color: rgba(255,255,255,0.1);
+}
+.section-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 20px 0 15px 0;
+    color: #0d6efd;
+}
